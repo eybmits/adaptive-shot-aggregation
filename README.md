@@ -2,9 +2,11 @@
 
 **Reorganizing Measurement Records in Quantum Machine Learning**
 
-Accepted at [IEEE QAI 2026](https://attend.ieee.org/qai-2026/).
+Accepted and presented at [IEEE QAI 2026](https://attend.ieee.org/qai-2026/),
+the 2nd IEEE International Conference on Quantum Artificial Intelligence
+(Nottingham, UK, 13–16 December 2026).
 
-[Paper on arXiv](https://arxiv.org/abs/2604.28160) · [Paper PDF](output/pdf/adaptive_shot_aggregation.pdf) · [Supplement](output/pdf/adaptive_shot_aggregation_supplement.pdf) · [Reproduction guide](docs/REPRODUCIBILITY.md)
+[Paper on arXiv](https://arxiv.org/abs/2604.28160) · [Paper PDF](output/pdf/adaptive_shot_aggregation.pdf) · [Supplement](output/pdf/adaptive_shot_aggregation_supplement.pdf) · [Conference talk (video)](talk/QAI2026-168_talk_recording.mp4) · [Reproduction guide](docs/REPRODUCIBILITY.md)
 
 [![CI](https://github.com/eybmits/adaptive-shot-aggregation/actions/workflows/verify.yml/badge.svg)](https://github.com/eybmits/adaptive-shot-aggregation/actions/workflows/verify.yml)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-3776AB.svg)](https://www.python.org/)
@@ -38,6 +40,13 @@ Grouped also allows the Raw and EV endpoints as fallback choices.
          width="760">
   </a>
 </p>
+
+## Conference talk
+
+A 12-minute narrated version of our IEEE QAI 2026 talk is in
+[`talk/QAI2026-168_talk_recording.mp4`](talk/QAI2026-168_talk_recording.mp4).
+It explains the idea for a machine-learning audience: why grouping shots acts as
+a free regularizer, and where it helps most. The narration uses a synthetic voice.
 
 ## Start here
 
@@ -134,6 +143,7 @@ See [hardware records and limits](docs/HARDWARE.md).
 | [`paper/`](paper/) | LaTeX sources and final figures |
 | [`output/pdf/`](output/pdf/) | Published paper and supplement PDFs, with checksums |
 | [`docs/`](docs/) | [Method](docs/METHOD.md), [results](docs/RESULTS.md), [data](docs/DATA.md), and reproduction guides |
+| [`talk/`](talk/) | Narrated video of the IEEE QAI 2026 talk |
 
 The paper uses the merged tables in
 [`results/qai_robust_protocol_santa_fe_manuscript/`](results/qai_robust_protocol_santa_fe_manuscript/).
