@@ -55,7 +55,7 @@ window and preprocessing settings.
 
 ## Simulated trajectories
 
-Mackey-Glass and Rossler trajectories are generated from frozen protocols,
+Mackey–Glass and Rössler trajectories are generated from frozen protocols,
 including `configs/mackey_glass_primary.json`. Generator settings and seeds are recorded in the
 result manifests.
 
