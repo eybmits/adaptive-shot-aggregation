@@ -9,8 +9,8 @@ Markus Baumann<sup>1</sup>, Maximilian Zorn<sup>1</sup>, Thomas Gabor<sup>2</sup
 <sup>1</sup>QAR-Lab, Department of Computer Science, LMU Munich, Munich, Germany<br>
 <sup>2</sup>Department of Computer Science, University of Exeter, Exeter, United Kingdom
 
-**Accepted and presented at [IEEE QAI 2026](https://attend.ieee.org/qai-2026/)**,
-the 2nd IEEE International Conference on Quantum Artificial Intelligence<br>
+**Accepted and presented at [IEEE QAI 2026](https://attend.ieee.org/qai-2026/)**<br>
+2nd IEEE International Conference on Quantum Artificial Intelligence<br>
 Nottingham, UK · 13–16 December 2026
 
 [![arXiv](https://img.shields.io/badge/arXiv-2604.28160-b31b1b.svg)](https://arxiv.org/abs/2604.28160)
@@ -92,9 +92,9 @@ and EV (`k = N`) stay in the search, so Grouped can always fall back to either.
 ### Why does it help?
 
 For a linear readout with squared loss, the grouped training loss splits
-exactly into two parts. At time step $t$ there are $G = N/k$ groups with mean
-features $\bar{x}_t^{(g)}$. Their average $\bar{x}_t$ is the EV feature vector,
-and $C_{k,t}$ is the covariance of the group means around it:
+exactly into two parts. At time step $`t`$ there are $`G = N/k`$ groups with mean
+features $`\bar{x}_t^{(g)}`$. Their average $`\bar{x}_t`$ is the EV feature vector,
+and $`C_{k,t}`$ is the covariance of the group means around it:
 
 ```math
 \frac{1}{G}\sum_{g=1}^{G}\bigl(y_t-b-w^\top\bar{x}_t^{(g)}\bigr)^2
@@ -104,8 +104,8 @@ and $C_{k,t}$ is the covariance of the group means around it:
 
 The penalty discourages large weights on feature combinations that fluctuate
 between groups. On a common feature scale and averaged over random groupings,
-it equals the shot covariance times $\frac{N-k}{k(N-1)}$, which is 1 at $k = 1$
-(Raw) and 0 at $k = N$ (EV). Choosing `k` therefore mainly chooses a
+it equals the shot covariance times $`\frac{N-k}{k(N-1)}`$, which is 1 at $`k = 1`$
+(Raw) and 0 at $`k = N`$ (EV). Choosing `k` therefore mainly chooses a
 regularization strength. The [method guide](docs/METHOD.md) gives the procedure
 and a practical checklist.
 
@@ -119,7 +119,7 @@ and a practical checklist.
 
 **Balanced budget: 500 time steps × 20 shots.** (a) Test error of EV, Grouped,
 and Raw across twenty Mackey–Glass trajectories. (b) Error is U-shaped in the
-group size $k$; the star marks the validated choice. (c) All four tasks show
+group size $`k`$; the star marks the validated choice. (c) All four tasks show
 the same dip below EV. (d) Paired EV-minus-Grouped test improvements; positive
 values favor Grouped. Large markers and bars are means and 95% intervals.
 Panels (b, c) use development data and (a, d) test data.
