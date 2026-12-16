@@ -43,6 +43,14 @@ Grouped also allows the Raw and EV endpoints as fallback choices.
 
 ## Conference talk
 
+<p align="center">
+  <a href="talk/QAI2026-168_talk_recording.mp4">
+    <img src="docs/assets/talk_thumbnail.jpg"
+         alt="Title slide of the IEEE QAI 2026 talk with a play button; opens the 12-minute video"
+         width="640">
+  </a>
+</p>
+
 A 12-minute narrated version of our IEEE QAI 2026 talk is in
 [`talk/QAI2026-168_talk_recording.mp4`](talk/QAI2026-168_talk_recording.mp4).
 It explains the idea for a machine-learning audience: why grouping shots acts as
